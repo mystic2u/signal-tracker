@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:44:03.655Z",
+  "generatedAt": "2026-12-20T07:42:23.662Z",
   "articles": [
     {
       "id": "7b4c4193ff1bb480",
@@ -301,6 +301,642 @@
       "source": "Trend Hunter"
     },
     {
+      "id": "7a0e32eb6f4656b0",
+      "title": "Sex & Relationships",
+      "url": "https://www.service95.com/tag/sex",
+      "datePublished": "2026-12-20T07:42:20.616Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "2b3d26cfda1bfa01",
+      "title": "The Culture List",
+      "url": "https://www.service95.com/tag/the-culture-list",
+      "datePublished": "2026-12-20T07:42:20.616Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "893a15a6cc158f43",
+      "title": "The Travel List",
+      "url": "https://www.service95.com/tag/the-travel-list",
+      "datePublished": "2026-12-20T07:42:20.616Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "3772feabc1b9e319",
+      "title": "The Reading List",
+      "url": "https://www.service95.com/tag/the-reading-list",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "685e576197a5d3b4",
+      "title": "The Books Dua Is Leaving Under The Tree This Year",
+      "url": "https://www.service95.com/the-books-dua-is-gifting-this-year",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "d3e1e51a32f98248",
+      "title": "See All Stories",
+      "url": "https://www.service95.com/stories",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "609d20dfd7ffcb47",
+      "title": "In Sudan’s Khartoum, Coptic Families Are Returning To A Changed City",
+      "url": "https://www.service95.com/coptic-christians-khartoum-homecoming",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "299d2fa766a0341e",
+      "title": "The Service95 Gift Guide Is Here (It’s All The Inspiration You Could Need)",
+      "url": "https://www.service95.com/festive-gift-guide",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "38065a3f75d73826",
+      "title": "The Latest From Book Club",
+      "url": "https://www.service95.com/book-club",
+      "datePublished": "2026-12-20T07:42:20.615Z",
+      "category": [
+        "lifestyle",
+        "culture"
+      ],
+      "description": "",
+      "author": "",
+      "imageUrl": "",
+      "source": "Service95"
+    },
+    {
+      "id": "22a81df1db7097ea",
+      "title": "‘SNL’: Timothée Chalamet’s SoundCloud Rapper’s Acting Career Takes Off Disturbingly Quickly",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-timothee-chalamet-soundcloud-rapper-acting-pete-davidson-colman-domingo-1235680125/",
+      "datePublished": "2026-12-20T07:37:59.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Smoke Chedda Tha Ass Getta and Pete Davidson's Guap Lord, the other half of Xan Mob, also debut a new song",
+      "author": "William Vaillancourt",
+      "imageUrl": "",
+      "source": "Rolling Stone"
+    },
+    {
+      "id": "fa73e50ec8d496c2",
+      "title": "Australia's Home Affairs department takes services offline after cyber incident",
+      "url": "https://mezha.net/eng/news/mezha-ed30e969358edd88c3751ac5_australia-s_home_affairs/",
+      "datePublished": "2026-12-20T07:23:51.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "A cyber incident disrupted a limited number of non-core online services run by Australia's Home Affairs department.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/australia-s-home-affairs-department-fe2a7daa6cfc.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "ad33555cf07d9376",
+      "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’",
+      "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
+      "datePublished": "2026-12-20T07:17:12.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "The \"Dune: Part Three\" star used his fourth time hosting \"Saturday Night Live\" to take aim at artificial intelligence.",
+      "author": "Ryan Lattanzio",
+      "imageUrl": "",
+      "source": "IndieWire"
+    },
+    {
+      "id": "fd7e5e2de43c49b8",
+      "title": "Who forged the Vikings’ Ulfberht swords?",
+      "url": "https://mezha.net/eng/news/mezha-6b1e97ab6640668a21730f88_who_forged_the/",
+      "datePublished": "2026-12-20T07:09:21.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "Around 1,000 years ago, Ulfberht swords were coveted prestige objects, but researchers have yet to establish where the first examples were made. They also disagree over whether some of the blades were made from steel brought to Europe from Asia.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/mystery-of-ulfberht-swords-e74453e3dae8.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "4556063fe5acaf48",
+      "title": "Oppo unveils Reno 17 F 5G with three 50 MP cameras and a 7,000 mAh battery",
+      "url": "https://mezha.net/eng/news/mezha-b9b473b5ff2947e8b88b130e_oppo_unveils_reno/",
+      "datePublished": "2026-12-20T07:01:31.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "The new Reno model pairs a periscope camera with a 7,000 mAh battery. Pre-orders are open in Indonesia, but Oppo has not yet disclosed its price.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/oppo-reveals-camera-focused-5g-a67761a37080.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "2c467ac0fc1123fc",
+      "title": "Financial Times: Zelensky cannot persuade candidates to become Ukraine’s ambassador to the US",
+      "url": "https://mezha.net/eng/news/mezha-eec6912fb228ad25e012aaa3_financial_times-_zelensky/",
+      "datePublished": "2026-12-20T06:55:01.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "Ukraine has been without an ambassador in Washington since August. Several candidates whom Volodymyr Zelensky offered the post turned it down.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/zmi-diznalis-pro-problemi-56847e9bfbcd.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "39664201cfbcb375",
+      "title": "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
+      "url": "https://consequence.net/2026/12/timothee-chalamet-snl-ai-safety/",
+      "datePublished": "2026-12-20T06:33:07.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "\"We don't all want to f*cking die, so please put something in.\" Timothee Chalamet Closes SNL with Passionate Plea for AI Safety Alex Young",
+      "author": "Alex Young",
+      "imageUrl": "",
+      "source": "Consequence"
+    },
+    {
+      "id": "41ddae7dcacc1d9d",
+      "title": "Kremlin seeks to weaken Ukraine financially: the main challenge is the 2027 budget",
+      "url": "https://mezha.net/eng/news/mezha-a201ef6d5637c6ba2961c393_kremlin_seeks_to/",
+      "datePublished": "2026-12-20T06:28:31.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "The author describes Russia’s plan to combine attacks on Ukraine’s economy with a possible reduction in external aid. He calls securing the budget for 2027 the most important task for Ukraine.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/10/23/kremlin-says-russia-did-158b12e14984.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "de6349a7dff36881",
+      "title": "SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-weekend-update-tucker-carlson-rages-christmas-grinch-1235680121/",
+      "datePublished": "2026-12-20T06:24:45.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Jeremy Culhane portrays the right-wing commentator complaining about all the ways Christmas is under attack",
+      "author": "William Vaillancourt",
+      "imageUrl": "",
+      "source": "Rolling Stone"
+    },
+    {
+      "id": "7ee42bbc8dc50e68",
+      "title": "Spanish activists urge outgoing government to clear migration application backlog",
+      "url": "https://mezha.net/eng/news/mezha-8b7dc93851b04844ffb2cae5_spanish_activists_urge/",
+      "datePublished": "2026-12-20T06:20:21.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "Campaigners are pressing Spain’s outgoing government to speed up decisions for nearly 1.2 million people who have applied to regularise their status, as anxiety grows over a possible PP-Vox coalition.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/mezha-photo-c08b03506c5f5509c7427551.jpg",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "e3cd8ed70b6d0045",
+      "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
+      "datePublished": "2026-12-20T06:18:55.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f***ing die,\" the Oscar nominee said.",
+      "author": "McKinley Franklin",
+      "imageUrl": "",
+      "source": "The Hollywood Reporter"
+    },
+    {
+      "id": "068dd81f2f29ab95",
+      "title": "Guterres is leaving the UN. Is the planet better off than it was 10 years ago?",
+      "url": "https://mezha.net/eng/news/mezha-4e18c8b5e5e78a3449edac3a_guterres_is_leaving/",
+      "datePublished": "2026-12-20T06:15:31.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "Renewable electricity capacity more than doubled during António Guterres’s tenure, but the world is still on course to exceed the 1.5°C warming limit and has fallen short on biodiversity targets.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/antonio-guterres-is-leaving-18fc61a0d6a5.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "fe494926633e1310",
+      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+      "datePublished": "2026-12-20T06:07:43.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli XCX, and his “Dune: Part Three” co-stars Anya Taylor-Joy and Jason Momoa. […]",
+      "author": "Jennifer Maas",
+      "imageUrl": "",
+      "source": "Variety"
+    },
+    {
+      "id": "b749e107a8407b2d",
+      "title": "New Year’s Eve 2026: 10 European destinations to celebrate",
+      "url": "https://mezha.net/eng/news/mezha-80e550820b05319a117a2c8a_new_year-s_eve/",
+      "datePublished": "2026-12-20T06:04:52.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "From fireworks over the River Thames to flaming fireballs in Scotland, these destinations offer different ways to welcome 2027.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/new-year-s-eve-2026-029f1f3d6782.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "d7de14bf34ef36f0",
+      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
+      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
+      "datePublished": "2026-12-20T05:43:44.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Timothée Chalamet revived fan-favorite “Saturday Night Live” character, brainless rapper $mokeCheddaThaAssGetta, alongside his partner, Pete Davidson’s Guaplord — and it all took place during a parody of Variety’s Actors on Actors. Chalamet was paired opposite Colman Domingo, played by Kenan Thompson, who was celebrating his role as Joseph Jackson in “Michael.” Meanwhile, Chalamet’s $mokeCheddaTha",
+      "author": "William Earl",
+      "imageUrl": "",
+      "source": "Variety"
+    },
+    {
+      "id": "9c095067f2785436",
+      "title": "‘SNL’ Cold Open: Howard Lutnick Appears Before Senate to Find Out What His Job Is",
+      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/snl-cold-open-howard-lutnick-appears-senate-commerce-secretary-1235680123/",
+      "datePublished": "2026-12-20T05:21:41.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Pete Davidson plays the Commerce secretary under fire for the Nvidia scandal",
+      "author": "William Vaillancourt",
+      "imageUrl": "",
+      "source": "Rolling Stone"
+    },
+    {
+      "id": "ba67751f0acb9f7b",
+      "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
+      "datePublished": "2026-12-20T05:12:52.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa. “This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio […]",
+      "author": "Jennifer Maas",
+      "imageUrl": "",
+      "source": "Variety"
+    },
+    {
+      "id": "abfdcf81196d1029",
+      "title": "Navarre startup makes 3D organ replicas for surgical training",
+      "url": "https://mezha.net/eng/news/mezha-a9eddf7b3f820963acb95730_navarre_startup_makes/",
+      "datePublished": "2026-12-20T05:07:31.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "Additive 3D makes hydrogel replicas of human organs for doctors, residents and medical students to practise procedures before surgery.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/navarre-startup-designs-3d-9d457cb5cf8b.webp",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "fdb45789b8db427c",
+      "title": "In post-#MeToo Britain, some say consent alone is not enough",
+      "url": "https://mezha.net/eng/news/mezha-48c81c07c12ccc2175638d61_in_post-metoo_britain/",
+      "datePublished": "2026-12-20T05:06:11.000Z",
+      "category": [
+        "society"
+      ],
+      "description": "British lawmakers plan a public consultation on whether 16- and 17-year-olds should be legally allowed to have sex only with people close to their own age. Campaigners and educators say consent laws alone cannot address power imbalances in relationships.",
+      "author": "Solod Serhii",
+      "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/mezha-photo-f136a5053797ec29b0b06d5c.jpg",
+      "source": "Mezha (Eng)"
+    },
+    {
+      "id": "308a2934b2faeda6",
+      "title": "Today’s the last day to own MS Office 2021 Pro for just $29.97",
+      "url": "https://mashable.com/tech/dec-20-microsoft-office-professional-2021-for-windows-lifetime-license",
+      "datePublished": "2026-12-20T05:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "Get Microsoft Office Professional 2021 for Windows for $29.97 (reg. $219.99) with code GIFT30 through Dec. 20.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/02XVRXMdzdyZcxa1kWhNLKp/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "e450aec32cc95b16",
+      "title": "Hurdle hints and answers for December 20, 2026",
+      "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-20-2026",
+      "datePublished": "2026-12-20T05:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "Hints and answers to today's Hurdle all in one place.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/00QKl5FPAOzb7wX557awFNN/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "386915230991b030",
+      "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/",
+      "datePublished": "2026-12-20T04:53:58.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.",
+      "author": "McKinley Franklin",
+      "imageUrl": "",
+      "source": "The Hollywood Reporter"
+    },
+    {
+      "id": "1e2196ad6cdc4d07",
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+      "datePublished": "2026-12-20T04:53:38.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]",
+      "author": "William Earl",
+      "imageUrl": "",
+      "source": "Variety"
+    },
+    {
+      "id": "b06f1913f7b349fb",
+      "title": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+      "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+      "datePublished": "2026-12-20T04:40:00.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Hit occult anime “Dan Da Dan” is getting its first standalone feature film, an adaptation of the manga’s fan-favorite “Zuma Arc,” which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, […]",
+      "author": "Naman Ramachandran",
+      "imageUrl": "",
+      "source": "Variety"
+    },
+    {
+      "id": "21c74e1c7af306cf",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "datePublished": "2026-12-20T03:36:13.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 41 # Comments: 6",
+      "author": "zdw",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
+      "id": "fcaca55f2fdab642",
+      "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+      "datePublished": "2026-12-20T03:15:16.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+      "author": "Ryan Epps",
+      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
+      "source": "Polygon"
+    },
+    {
+      "id": "e4adb5ed3112f972",
+      "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "url": "https://www.polygon.com/best-biographies-page-turners/",
+      "datePublished": "2026-12-20T03:01:17.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+      "author": "S.W. Sondheimer",
+      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
+      "source": "Polygon"
+    },
+    {
+      "id": "14a85632c2445e25",
+      "title": "NYT Connections hints today: Meanings for each word for Dec. 20, 2026",
+      "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-20-2026",
+      "datePublished": "2026-12-20T03:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1288.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/05QempHvD8mnv312i2vVyWb/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "731f3e4763b0b53e",
+      "title": "NYT Connections hints today: Clues, answers for December 20, 2026",
+      "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-20-2026",
+      "datePublished": "2026-12-20T03:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/07ggVw2ZO88BvKEfQFgT4ZT/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "46149aab401d4e2f",
+      "title": "NYT Strands hints, answers for December 20, 2026",
+      "url": "https://mashable.com/entertainment/strands-nyt-hint-december-20-2026",
+      "datePublished": "2026-12-20T03:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "The NYT Strands hints and answers you need to make the most of your puzzling experience.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/03sRKZTS8vUFLs6gNXQVpjC/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "dc0d1843224bc296",
+      "title": "Wordle today: Answer, hints for December 20, 2026",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-december-20-2026",
+      "datePublished": "2026-12-20T03:00:00.000Z",
+      "category": [
+        "culture",
+        "tech",
+        "lifestyle"
+      ],
+      "description": "Here's the answer for \"Wordle\" #2010 on December 20 as well as a few hints, tips, and clues to help you solve it yourself.",
+      "author": "",
+      "imageUrl": "https://helios-i.mashable.com/imagery/articles/02lFWh06NA4PbF5XuDSvCUu/hero-image.jpg",
+      "source": "Mashable"
+    },
+    {
+      "id": "63cf05c9cb3f9b48",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "datePublished": "2026-12-20T02:44:21.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 272 # Comments: 114",
+      "author": "ethicsNotFound",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
+      "id": "a9a8f0b66970cea9",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "datePublished": "2026-12-20T02:43:03.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 49 # Comments: 9",
+      "author": "coderion",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
+      "id": "05f7878dafa77613",
+      "title": "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
+      "datePublished": "2026-12-20T02:42:25.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "The actress said an unnamed woman, who told Dennings she was \"from the studio,\" was present during her fitting and was \"really critiquing my body.\"",
+      "author": "McKinley Franklin",
+      "imageUrl": "",
+      "source": "The Hollywood Reporter"
+    },
+    {
+      "id": "8c7e53a88b515fdb",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "datePublished": "2026-12-20T02:16:33.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 255 # Comments: 47",
+      "author": "brian-bfz",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
+      "id": "bead9eed8559dd34",
+      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "datePublished": "2026-12-20T02:15:16.000Z",
+      "category": [
+        "entertainment"
+      ],
+      "description": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+      "author": "Ashely Claudino",
+      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+      "source": "Polygon"
+    },
+    {
+      "id": "ce142d71f537f9f9",
+      "title": "Weighted Foot Inserts - InventHelp Presents Weighted Insoles For Everyday Exercise (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/weighted-foot-inserts",
+      "datePublished": "2026-12-20T02:10:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) InventHelp is presenting a weighted insole concept designed to make everyday movement more demanding. Intended for walking, exercise and other physical activities, the inserts add resistance while...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662588/662588_1_468.jpeg",
+      "source": "Trend Hunter"
+    },
+    {
+      "id": "a1e9dd5eec8a3d87",
+      "title": "Expanded Voice Assistants - Anthropic Adds Workplace Tools And Multilingual Dictation To Claude (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/expanded-voice-assistants",
+      "datePublished": "2026-12-20T01:40:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) Anthropic is expanding Claude's voice capabilities, turning the chatbot into a more hands-on work assistant with task controls and dictation in 60 languages. Users can give spoken instructions to...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662583/662583_1_468.jpeg",
+      "source": "Trend Hunter"
+    },
+    {
       "id": "395efa0af3dc8b9a",
       "title": "Aaron Taylor-Johnson Reveals Extreme ‘Werwulf’ Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/",
@@ -326,6 +962,19 @@
       "author": "staff@engadget.com (Erin Carson)",
       "imageUrl": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
       "source": "Engadget"
+    },
+    {
+      "id": "8f5d2bfce534af88",
+      "title": "Speech Assistant Tools - Meta Brings Muse Realtime Voice to App Builders Through Its API (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/speech-assistant-tools",
+      "datePublished": "2026-12-20T01:10:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) Meta is bringing Muse Realtime Voice to app builders, offering a speech-to-speech model that answers quickly and handles low-level reasoning. The model powers Muse and can be used to add a voice...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662582/662582_1_468.jpeg",
+      "source": "Trend Hunter"
     },
     {
       "id": "a687afcec41bce53",
@@ -355,6 +1004,20 @@
       "source": "Engadget"
     },
     {
+      "id": "53b2031ed3417b77",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "datePublished": "2026-12-20T00:59:15.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 211 # Comments: 164",
+      "author": "aghuang",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
       "id": "1e426a0ea24e954d",
       "title": "Danny Boyle Says Sony Wants a Gap Before 28 Years Later III",
       "url": "https://mezha.net/eng/news/mezha-870a537ef40ade3debda8247_danny_boyle_says/",
@@ -379,6 +1042,19 @@
       "author": "Solod Serhii",
       "imageUrl": "https://mezha.fsn1.your-objectstorage.com/ua/uploads/2026/12/20/these-chromebooks-will-stop-eff3a8ed3ede.webp",
       "source": "Mezha (Eng)"
+    },
+    {
+      "id": "3bbf45f8d2feed5e",
+      "title": "AI Mobile App Builders - Lovable Expands Its No-Code Platform To Create iOS And Android Apps (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/ai-mobile-app-builders",
+      "datePublished": "2026-12-20T00:40:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) Lovable is expanding its AI app-building platform beyond websites, allowing people without coding experience to create apps for iPhone and Android using text prompts. Users can start a mobile app...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662581/662581_1_468.jpeg",
+      "source": "Trend Hunter"
     },
     {
       "id": "ce29bdfefaeb63c7",
@@ -474,6 +1150,19 @@
       "source": "Engadget"
     },
     {
+      "id": "f22012b537d349c4",
+      "title": "Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/pour-over-chicken-burgers",
+      "datePublished": "2026-12-20T00:10:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) KFC is making gravy the centrepiece of its latest festive menu addition with the Gravymas Burger, a seasonal sandwich served with a regular portion of gravy to pour over the top. The burger...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662577/662577_1_468.jpeg",
+      "source": "Trend Hunter"
+    },
+    {
       "id": "9b34cb517eadb476",
       "title": "You can turn your old DVD player into a media center using Raspberry Pi",
       "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/",
@@ -541,6 +1230,19 @@
       "source": "Hacker News"
     },
     {
+      "id": "03e3406a15e38fc2",
+      "title": "Consumer AI Hubs - HeyOpen Brings Chat, Media Creation and Model Switching Into One App (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/consumer-ai-hubs",
+      "datePublished": "2026-12-19T23:40:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) HeyOpen brings artificial intelligence (AI) chat, media creation, and model switching into a single consumer app, giving everyday AI users a single place to compare outputs without juggling...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662575/662575_1_468.jpeg",
+      "source": "Trend Hunter"
+    },
+    {
       "id": "b592d054d8488ffb",
       "title": "MNT previews 7-inch Vector tablet with replaceable processor module",
       "url": "https://mezha.net/eng/news/mezha-2770db5fdc97db2c1c053fc5_mnt_previews_7-inch/",
@@ -592,6 +1294,19 @@
       "author": "Ashely Claudino",
       "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
       "source": "Polygon"
+    },
+    {
+      "id": "b2f09ec5735b5132",
+      "title": "Retro Christmas Biscuits - M&amp;S Revives St Michael Branding For Its Big Six Biscuit Box (TrendHunter.com)",
+      "url": "https://www.trendhunter.com/trends/retro-christmas-biscuits",
+      "datePublished": "2026-12-19T23:10:00.000Z",
+      "category": [
+        "trends"
+      ],
+      "description": "(TrendHunter.com) M&S is giving its Christmas pantry range a retro update with the limited-edition Big Six Biscuits, a mixed assortment featuring familiar treats in packaging inspired by the retailer's archive. The...",
+      "author": "",
+      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662573/662573_1_468.jpeg",
+      "source": "Trend Hunter"
     },
     {
       "id": "6e9ab2017c4ec693",
@@ -5876,6 +6591,20 @@
       "source": "Vulture"
     },
     {
+      "id": "3def782965e27a19",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "datePublished": "2026-12-18T22:15:24.000Z",
+      "category": [
+        "forums",
+        "tech"
+      ],
+      "description": "Article URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133 Comments URL: https://news.ycombinator.com/item?id=50958100 Points: 35 # Comments: 18",
+      "author": "bookofjoe",
+      "imageUrl": "",
+      "source": "Hacker News"
+    },
+    {
       "id": "fe00ccdbb5953e95",
       "title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
       "url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/",
@@ -6019,729 +6748,6 @@
       "author": "",
       "imageUrl": "",
       "source": "Highsnobiety"
-    },
-    {
-      "id": "495f3a81acebb997",
-      "title": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note ",
-      "url": "https://www.highsnobiety.com/p/nike-sb-code-58-cream-ii/",
-      "datePublished": "2026-12-18T21:53:00.000Z",
-      "category": [
-        "internet-culture",
-        "fashion"
-      ],
-      "description": "Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model.",
-      "author": "",
-      "imageUrl": "",
-      "source": "Highsnobiety"
-    },
-    {
-      "id": "8d095fbbf8e68bd6",
-      "title": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team",
-      "url": "https://variety.com/2026/music/news/grammy-pe-wing-to-honor-jimmy-jam-terry-lewis-1236979340/",
-      "datePublished": "2026-12-18T21:52:06.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Ahead of the 2027 Grammys, the Recording Academy Producers & Engineers Wing will salute the legendary songwriting-production duo Jimmy Jam & Terry Lewis at its annual Grammy Week Celebration, taking place Wednesday, Feb. 3. With a discography that includes smashes with Beyoncé, Céline Dion, Elton John, Janet Jackson, Michael Jackson and many more, Jam & […]",
-      "author": "Jem Aswad",
-      "imageUrl": "",
-      "source": "Variety"
-    },
-    {
-      "id": "0f49f6b627042ff4",
-      "title": "Immich v4.0",
-      "url": "https://immich.app/blog/v4.0.0-release",
-      "datePublished": "2026-12-18T21:51:46.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 63 # Comments: 14",
-      "author": "crtasm",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "e3e34fc67c47688a",
-      "title": "Show HN: Assert – A new way to review software",
-      "url": "https://news.ycombinator.com/item?id=50957838",
-      "datePublished": "2026-12-18T21:51:21.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Hi HN! I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for delegating and reviewing engineering work around these ideas: 1. Review the product before the code. Source code is often complex; good products are usually simple. When an agent hands you work, you sh",
-      "author": "devinplumb",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "3b3326af20da430d",
-      "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status ",
-      "url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-year-of-the-goat/",
-      "datePublished": "2026-12-18T21:50:39.000Z",
-      "category": [
-        "internet-culture",
-        "fashion"
-      ],
-      "description": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet.",
-      "author": "",
-      "imageUrl": "",
-      "source": "Highsnobiety"
-    },
-    {
-      "id": "6add1454250a52fb",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "datePublished": "2026-12-18T21:47:17.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 79 # Comments: 36",
-      "author": "notfried",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "20722453dd86950e",
-      "title": "Interpol Announce New North American Tour Dates",
-      "url": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
-      "datePublished": "2026-12-18T21:44:16.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The alt-rockers have expanded their 2027 North American tour with a run of west coast dates in May 2027. Interpol Announce New North American Tour Dates Alex Young",
-      "author": "Alex Young",
-      "imageUrl": "",
-      "source": "Consequence"
-    },
-    {
-      "id": "d107702a437bef90",
-      "title": "How Editor Joe Walker Wrangled the Massive ‘Dune: Part Three’ Into Submission",
-      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
-      "datePublished": "2026-12-18T21:43:51.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The \"Dune\" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer.",
-      "author": "Anne Thompson",
-      "imageUrl": "",
-      "source": "IndieWire"
-    },
-    {
-      "id": "ca0fa4c61e414a8a",
-      "title": "Nancy Mace Is Burning It Down On Her Way Out: ‘F–k You, People Need to Go to Jail’",
-      "url": "https://www.rollingstone.com/politics/politics-features/nancy-mace-livid-trump-epstein-files-veto-1235678639/",
-      "datePublished": "2026-12-18T21:40:27.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The outgoing congresswoman is livid over the Trump administration's handling of the Epstein files, calling it a \"cover up\"",
-      "author": "Tessa Stuart",
-      "imageUrl": "",
-      "source": "Rolling Stone"
-    },
-    {
-      "id": "90ef9cee8026e84a",
-      "title": "Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse”",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/",
-      "datePublished": "2026-12-18T21:40:23.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Meta’s annual two-day event recently concluded its 13th iteration.",
-      "author": "Erin Lassner",
-      "imageUrl": "",
-      "source": "The Hollywood Reporter"
-    },
-    {
-      "id": "5d29adb11ae0d8a3",
-      "title": "Long-Range Camping Flashlights - Xiaomi Packs 2,300 Lumens into the Mijia Flashlight (TrendHunter.com)",
-      "url": "https://www.trendhunter.com/trends/long-range-camping-flashlights",
-      "datePublished": "2026-12-18T21:40:00.000Z",
-      "category": [
-        "trends"
-      ],
-      "description": "(TrendHunter.com) Xiaomi is bringing a brighter handheld light to campers with the Mijia High-Power Flashlight, a model that delivers up to 2,300 lumens and adds adjustable focus. The straight black flashlight is...",
-      "author": "",
-      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662393/662393_1_468.jpeg",
-      "source": "Trend Hunter"
-    },
-    {
-      "id": "747a459adb161ba6",
-      "title": "9 Movies You Can Finally Watch at Home in December",
-      "url": "http://www.vulture.com/article/best-new-movies-to-buy-rent-on-demand-december-2026.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "datePublished": "2026-12-18T21:35:27.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Blockbusters, Oscar bait, and the most ambitious stop-motion ever made.",
-      "author": "Brian Tallerico",
-      "imageUrl": "https://pyxis.nymag.com/v1/imgs/057/f89/888d75a5878f6f6d1633cb2ca1138bc692-iplayrocky.1x.rsocial.w1200.jpg",
-      "source": "Vulture"
-    },
-    {
-      "id": "314f966820b1f129",
-      "title": "Avengers: Doomsday: The Kotaku Review",
-      "url": "https://kotaku.com/avengers-doomsday-review-robert-downey-jr-doctor-doom-steve-rogers-chris-evans-2001010859",
-      "datePublished": "2026-12-18T21:32:41.000Z",
-      "category": [
-        "internet-culture"
-      ],
-      "description": "The MCU’s biggest crossover spends most of its runtime trying (and failing) to justify its existence",
-      "author": "Kenneth Shepard",
-      "imageUrl": "https://kotaku.com/app/uploads/2026/12/doomsday-2-1280x720.jpg",
-      "source": "Kotaku"
-    },
-    {
-      "id": "48267d1d76200ee9",
-      "title": "Geneviève Bujold, Oscar-Nominated ‘Dead Ringers’ Actress, Dead at 84",
-      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/genevieve-bujold-dead-ringers-actress-dead-obituary-1235679715/",
-      "datePublished": "2026-12-18T21:31:42.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Canadian actress also starred in Coma, Tightrope, and was Academy Award-nominated for Anne of the Thousand Days",
-      "author": "Daniel Kreps",
-      "imageUrl": "",
-      "source": "Rolling Stone"
-    },
-    {
-      "id": "0aa917438552e28f",
-      "title": "Stephen Miller Hires January 6 Organizer as Trump’s Newest Aide",
-      "url": "https://newrepublic.com/post/219256/stephen-miller-hires-january-6-organizer-donald-trump-adviser",
-      "datePublished": "2026-12-18T21:27:56.000Z",
-      "category": [
-        "culture"
-      ],
-      "description": "One of Donald Trump’s most rabid supporters will now be advising him. Caroline Wren, one of the organizers of the January 6, 2021, Ellipse rally that set the stage for the attack on the U.S. Capitol, is expected to join the Trump administration as a senior adviser to the president. Wren’s hard-launch into the upper echelons of the White House bypasses traditional hiring strategies for presidential",
-      "author": "Ellie Quinlan Houghtaling",
-      "imageUrl": "https://images.newrepublic.com/682d9b4a5f9a6e77bac9ce9ba67c7a540bd495e8.jpeg?w=1600&q=75&dpi=1&fm=pjpg&fit=crop&crop=faces&ar=3:2",
-      "source": "The New Republic"
-    },
-    {
-      "id": "c0c7f0abf1ca077f",
-      "title": "Muse Glimmer 30B",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "datePublished": "2026-12-18T21:24:54.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://dev.meta.ai/models/muse-glimmer Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 159 # Comments: 47",
-      "author": "giancarlostoro",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "2c046e66b4e3b71a",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "datePublished": "2026-12-18T21:21:31.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://research.meta.ai/blog/muse-glimmer-1-5 Comments URL: https://news.ycombinator.com/item?id=50957468 Points: 32 # Comments: 3",
-      "author": "acossta",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "0687a7df4e8a6493",
-      "title": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
-      "url": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
-      "datePublished": "2026-12-18T21:15:00.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The Game Awards may be over, but the video-game-industry awards season is just beginning. The BAFTA Game Awards unveiled its 2027 longlist Dec. 8, which included 12 nods for “Grand Theft Auto VI.” Created by Rockstar Games North, the title won eight awards at The Game Awards in Los Angeles on Dec. 10. While published […]",
-      "author": "Jennifer Maas",
-      "imageUrl": "",
-      "source": "Variety"
-    },
-    {
-      "id": "860c0d0c9ea1c2d4",
-      "title": "Göteborg Festival to Open With the Awaited ‘Weird Elliot,’ from Sundance-Selected ‘Koko-di Koko-da’ Director Johannes Nyholm",
-      "url": "https://variety.com/2026/film/global/goteborg-festival-opener-weird-elliot-johannes-nyholm-1236979224/",
-      "datePublished": "2026-12-18T21:10:02.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The 50th edition of Sweden’s Göteborg Film Festival is set open on Jan. 29 with a gala screening of Johannes Nyholm’s “Weird Elliot,” the director’s follow-up to Sundance-selected psycho horror “Koko-di Koko-da” and the latest from one of Scandinavia’s most singular filmmakers. The biggest film festival and film-TV market in the Nordics, next year’s Göteborg […]",
-      "author": "John Hopewell",
-      "imageUrl": "",
-      "source": "Variety"
-    },
-    {
-      "id": "2828a2a7b35b0be6",
-      "title": "Barley-Based Soft Drinks - Softy Builds Alcohol-Free Cans Around British Barley (TrendHunter.com)",
-      "url": "https://www.trendhunter.com/trends/barley-based-soft-drinks",
-      "datePublished": "2026-12-18T21:10:00.000Z",
-      "category": [
-        "trends"
-      ],
-      "description": "(TrendHunter.com) Softy is expanding alcohol-free drinking with canned beverages built around British barley, giving drinkers who want body and complexity without alcohol a malt-led option that is not sold as an...",
-      "author": "",
-      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662113/662113_1_468.jpeg",
-      "source": "Trend Hunter"
-    },
-    {
-      "id": "3387dcc91e8f349e",
-      "title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
-      "url": "https://variety.com/2026/film/news/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-1236979241/",
-      "datePublished": "2026-12-18T21:03:39.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Kendrick Lamar and Dave Free have exited their roles as producers of a much-anticipated movie from “South Park” creators Trey Parker and Matt Stone. The project was first announced in 2022, with Lamar and Free‘s pgLang teaming with Stone and Parker‘s Park County banner to produce a new feature film for Paramount. Production was set […]",
-      "author": "Angelique Jackson",
-      "imageUrl": "",
-      "source": "Variety"
-    },
-    {
-      "id": "83b6ac5fa485d3f6",
-      "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
-      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
-      "datePublished": "2026-12-18T21:03:02.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Check out the free games you can try out this week across all digital platforms.",
-      "author": "Ashely Claudino",
-      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/palworld-boss_pw-1.jpg",
-      "source": "Polygon"
-    },
-    {
-      "id": "9fc206d4f3601757",
-      "title": "General distaste for J.D. Vance kept Lily Collins from Emily In Paris' event",
-      "url": "https://www.avclub.com/lily-collins-skipped-emily-in-paris-event-because-jd-vance",
-      "datePublished": "2026-12-18T21:02:17.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "After learning the Vice President would be there, the titular star of Netflix's Parisian rom-com Emily In Paris avoided an event at the French ambassador's Washington, D.C., residence last week.",
-      "author": "Matt Schimkowitz",
-      "imageUrl": "https://img.pastemagazine.com/wp-content/avuploads/2024/09/16110655/emily-in-paris-renewed-season-5-netflix-square.jpeg",
-      "source": "The A.V. Club"
-    },
-    {
-      "id": "5f3b37525df6f9b2",
-      "title": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
-      "url": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
-      "datePublished": "2026-12-18T21:00:17.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "In this week's TV streaming column, there's the release of an animated show set in a well-established world, a Taylor Sheridan spinoff, and more.",
-      "author": "Maria Loreto",
-      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unaccustomed_earth_n_s1_e8_00_29_21_15r.jpg",
-      "source": "Polygon"
-    },
-    {
-      "id": "d21ad0e86abb56d4",
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "datePublished": "2026-12-18T21:00:00.000Z",
-      "category": [
-        "tech",
-        "lifestyle"
-      ],
-      "description": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
-      "author": "staff@engadget.com (Vincent Arogya)",
-      "imageUrl": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg",
-      "source": "Engadget"
-    },
-    {
-      "id": "c226ed6d151d5ba2",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "datePublished": "2026-12-18T20:56:56.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 113 # Comments: 30",
-      "author": "MadrasThorn",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "147a343cc3cb7ea8",
-      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-      "url": "https://subjective.work/blog/piskuit/en.html",
-      "datePublished": "2026-12-18T20:51:03.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 16 # Comments: 1",
-      "author": "hyproxia",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "2d2eaa65f804c7c0",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "datePublished": "2026-12-18T20:50:26.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 130 # Comments: 88",
-      "author": "aghuang",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "48d470d8049d9c11",
-      "title": "AI companion company to host event to lose your virginity to AI",
-      "url": "https://mashable.com/life/joi-ai-event-to-lose-virginity-to-ai",
-      "datePublished": "2026-12-18T20:50:00.000Z",
-      "category": [
-        "culture",
-        "tech",
-        "lifestyle"
-      ],
-      "description": "Joi AI is hosting a supposed record-breaking event of people 'losing their virginity' to AI.",
-      "author": "",
-      "imageUrl": "https://helios-i.mashable.com/imagery/articles/02foP8FdDTohqYQd10Iy2fG/hero-image.jpg",
-      "source": "Mashable"
-    },
-    {
-      "id": "d62a01499d2c9a79",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "datePublished": "2026-12-18T20:48:26.000Z",
-      "category": [
-        "tech"
-      ],
-      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "author": "Rebecca Bellan",
-      "imageUrl": "",
-      "source": "TechCrunch"
-    },
-    {
-      "id": "ee9efc0090f36a90",
-      "title": "Here’s When and Where You Can Stream ‘Frisco King’",
-      "url": "https://www.rollingstone.com/product-recommendations/lifestyle/where-to-watch-frisco-king-paramount-plus-1235679429/",
-      "datePublished": "2026-12-18T20:46:19.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Starring Samuel L. Jackson, the new series is the latest from Taylor Sheridan",
-      "author": "Jonathan Zavaleta",
-      "imageUrl": "",
-      "source": "Rolling Stone"
-    },
-    {
-      "id": "f523ca5049da3d82",
-      "title": "Updated Holiday Verse",
-      "url": "https://www.newyorker.com/cartoons/blitts-kvetchbook/updated-holiday-verse",
-      "datePublished": "2026-12-18T20:46:12.000Z",
-      "category": [
-        "culture"
-      ],
-      "description": "Like Elf on a Shelf, but a thousand times worse.",
-      "author": "Barry Blitt",
-      "imageUrl": "",
-      "source": "The New Yorker"
-    },
-    {
-      "id": "a028039df67346a1",
-      "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
-      "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
-      "datePublished": "2026-12-18T20:46:03.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
-      "author": "Walden Green",
-      "imageUrl": "",
-      "source": "Pitchfork"
-    },
-    {
-      "id": "867e900ddae0f7a9",
-      "title": "7 tech gifts for mom that are anything but boring",
-      "url": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
-      "datePublished": "2026-12-18T20:45:02.000Z",
-      "category": [
-        "tech",
-        "lifestyle"
-      ],
-      "description": "She really doesn't need another candle.",
-      "author": "staff@engadget.com (Gabriela Vătu)",
-      "imageUrl": "https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg",
-      "source": "Engadget"
-    },
-    {
-      "id": "48b40bda563f7ee1",
-      "title": "Lunar New Year Sneakers - Nike Designs Goat Motifs into China-Only NSW Capsule (TrendHunter.com)",
-      "url": "https://www.trendhunter.com/trends/lunar-new-year-sneakers-trends",
-      "datePublished": "2026-12-18T20:40:00.000Z",
-      "category": [
-        "trends"
-      ],
-      "description": "(TrendHunter.com) Nike Sportswear is bringing its Chinese New Year footwear and apparel capsule to China early, with a Year of the Goat range arriving before the holiday next February. The drop covers the Air Force...",
-      "author": "",
-      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662372/662372_1_468.jpeg",
-      "source": "Trend Hunter"
-    },
-    {
-      "id": "6b572fe18b734316",
-      "title": "Who Is Fratricideboy?",
-      "url": "https://knowyourmeme.com/memes/people/fratricideboy",
-      "datePublished": "2026-12-18T20:35:10.000Z",
-      "category": [
-        "internet-culture"
-      ],
-      "description": "Fratricideboy, also stylized as Fratricide or FRATRICIDEBOY, is a digital artist who has been active online primarily throughout the mid-2020s. The artist is known for creating grotesque and deliberately provocative artwork featuring original characters (OCs), as well as short animations and an in-progress web series known as Canine Season, or simply Canine.",
-      "author": "",
-      "imageUrl": "https://i.kym-cdn.com/entries/icons/mobile/000/057/988/Screenshot_2026-12-17_110050.jpg",
-      "source": "Know Your Meme"
-    },
-    {
-      "id": "028b0add857b3d4d",
-      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "datePublished": "2026-12-18T20:30:00.000Z",
-      "category": [
-        "tech",
-        "lifestyle"
-      ],
-      "description": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
-      "author": "staff@engadget.com (Billy Steele)",
-      "imageUrl": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg",
-      "source": "Engadget"
-    },
-    {
-      "id": "210c31ab5cb256af",
-      "title": "Trump Could Soon Be Talking About This Man’s Butt Again",
-      "url": "https://newrepublic.com/post/219251/donald-trump-jon-husted-run-senate-again",
-      "datePublished": "2026-12-18T20:23:43.000Z",
-      "category": [
-        "culture"
-      ],
-      "description": "Readers, beware: More presidential rhapsodies about John Husted’s ass could be on the horizon. The former Ohio senator is reportedly considering another run against Senator Sherrod Brown, surprising Republicans that expected him to make a bid for Ohio’s gubernatorial office, which opens in 2030, according to Semafor’s Burgess Everett. Brown bested Husted during a special election in November and w",
-      "author": "Ellie Quinlan Houghtaling",
-      "imageUrl": "https://images.newrepublic.com/783f944d58ed69b8b05fef8dcd5c27029758bdf3.jpeg?w=1600&q=75&dpi=1&fm=pjpg&fit=crop&crop=faces&ar=3:2",
-      "source": "The New Republic"
-    },
-    {
-      "id": "fd0a926ed7db6517",
-      "title": "The Farce Against Nicolás Maduro Has Entered the Courtroom",
-      "url": "https://jacobin.com/2026/12/maduro-flores-trial-trump-imperialism",
-      "datePublished": "2026-12-18T20:21:04.631Z",
-      "category": [
-        "society"
-      ],
-      "description": "Shortly after 11 a.m. on December 17, US District Judge Analisa Torres entered her courtroom on the fifteenth floor of the Daniel Patrick Moynihan United States Courthouse in Lower Manhattan. As is the customary decorum, the assembled attorneys, press, and public all rose. Judge Torres looked over the courtroom and asked, “Where are the defendants?” The courtroom remained standing for several minu",
-      "author": "Chip Gibbons",
-      "imageUrl": "",
-      "source": "Jacobin"
-    },
-    {
-      "id": "8712ad529c831aab",
-      "title": "The 11 Best Movies and TV Shows to Watch This Weekend",
-      "url": "http://www.vulture.com/article/what-to-watch-this-weekend-best-new-movies-tv-december-18-20.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "datePublished": "2026-12-18T20:19:36.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "There’s a lot more than Dunesday playing.",
-      "author": "Savannah Salazar",
-      "imageUrl": "https://pyxis.nymag.com/v1/imgs/9cd/628/0d67f8ea584b9de12a975a8e4ddd4a0936-streamliner-12-18-2026.1x.rsocial.w1200.jpg",
-      "source": "Vulture"
-    },
-    {
-      "id": "0af1529b28553d82",
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-      "datePublished": "2026-12-18T20:16:46.000Z",
-      "category": [
-        "tech",
-        "lifestyle"
-      ],
-      "description": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-      "author": "staff@engadget.com (Ian Carlos Campbell)",
-      "imageUrl": "https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg",
-      "source": "Engadget"
-    },
-    {
-      "id": "1cdd952a636a105a",
-      "title": "Rammstein Drummer Christoph Schneider Plays Shinedown Hit as He Hears It for First Time",
-      "url": "https://consequence.net/2026/12/rammstein-christoph-schneider-shinedown-drumeo/",
-      "datePublished": "2026-12-18T20:15:26.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The German industrial drummer tackles \"Sound of Madness\" for Drumeo. Rammstein Drummer Christoph Schneider Plays Shinedown Hit as He Hears It for First Time Spencer Kaufman",
-      "author": "Spencer Kaufman",
-      "imageUrl": "",
-      "source": "Consequence"
-    },
-    {
-      "id": "90aa9aa1f931fb1e",
-      "title": "Remember Those Empty Boxes Beyoncé Sold for $948? They’re Full of Exclusive Vinyl Records",
-      "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
-      "datePublished": "2026-12-18T20:12:34.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Handcrafted in Los Angeles from solid pine wood and lined with green velvet, the Bee Keeper Collector's Box arrived full of vinyl, some of which are signed and have never been pressed before",
-      "author": "Larisha Paul",
-      "imageUrl": "",
-      "source": "Rolling Stone"
-    },
-    {
-      "id": "cc3ab6b9652703d7",
-      "title": "Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027",
-      "url": "https://mashable.com/tech/android-qualcomm-snapdragon-chips-more-expensive-2027",
-      "datePublished": "2026-12-18T20:11:46.000Z",
-      "category": [
-        "culture",
-        "tech",
-        "lifestyle"
-      ],
-      "description": "Smartphones uniformly got more expensive in 2026, and that trend might continue (at least for Android devices) in 2027.",
-      "author": "",
-      "imageUrl": "https://helios-i.mashable.com/imagery/articles/05BKA43JNwcIJKcsTbKfyRU/hero-image.webp",
-      "source": "Mashable"
-    },
-    {
-      "id": "5e4e9b44fb7e1511",
-      "title": "Reversed-Print Retro Sneakers - Jordan Brand Designs a New Air Jordan 3 Flip for February 13 (TrendHunter.com)",
-      "url": "https://www.trendhunter.com/trends/reversed-print-retro-sneakers",
-      "datePublished": "2026-12-18T20:10:00.000Z",
-      "category": [
-        "trends"
-      ],
-      "description": "(TrendHunter.com) Jordan Brand is adding a Platinum Tint version of the Air Jordan 3 Flip, using the model's reversed leather-and-elephant-print layout to give the retro basketball shoe a lighter look. Silver...",
-      "author": "",
-      "imageUrl": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662371/662371_1_468.jpeg",
-      "source": "Trend Hunter"
-    },
-    {
-      "id": "5e39732661eb34e0",
-      "title": "Bongo Cat",
-      "url": "https://bongo.cat/",
-      "datePublished": "2026-12-18T20:06:49.000Z",
-      "category": [
-        "forums",
-        "tech"
-      ],
-      "description": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 53 # Comments: 5",
-      "author": "colejohnson66",
-      "imageUrl": "",
-      "source": "Hacker News"
-    },
-    {
-      "id": "d3a9ad9459ecf0c1",
-      "title": "Avengers: Doomsday Is a Mess Because Its Production Was a Mess",
-      "url": "http://www.vulture.com/article/avengers-doomsday-is-messy-because-its-production-was-messy.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part",
-      "datePublished": "2026-12-18T20:05:12.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "There was a long (and expensive) hiatus during filming while writers retooled the script, which was being made up as the production went along.",
-      "author": "Chris Lee",
-      "imageUrl": "https://pyxis.nymag.com/v1/imgs/1af/b98/7600776ca40f10fc589cb338d21b808469-MCDAVDO-WD009.1x.rsocial.w1200.jpg",
-      "source": "Vulture"
-    },
-    {
-      "id": "58de28d2694119d2",
-      "title": "Nvidias quarterly report arrived late, and it came with big warnings for investors",
-      "url": "https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors",
-      "datePublished": "2026-12-18T20:02:12.000Z",
-      "category": [
-        "culture",
-        "tech",
-        "lifestyle"
-      ],
-      "description": "In its Q3 quarterly report, Nvidia warned investors about some notable risks that could impact the company's performance in the year to come.",
-      "author": "",
-      "imageUrl": "https://helios-i.mashable.com/imagery/articles/05J49WqU1hmUs59SU98OPou/hero-image.jpg",
-      "source": "Mashable"
-    },
-    {
-      "id": "ed0359c0f439cf70",
-      "title": "Sony Tests Very Dirty PS5 Consoles Because It Knows You Never Dust Back There",
-      "url": "https://kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822",
-      "datePublished": "2026-12-18T20:00:43.000Z",
-      "category": [
-        "internet-culture"
-      ],
-      "description": "The company does a lot of testing to ensure the PlayStation 5 works in extreme circumstances",
-      "author": "Zack Zwiezen",
-      "imageUrl": "https://kotaku.com/app/uploads/2026/12/Dirty-ps5-1280x720.jpg",
-      "source": "Kotaku"
-    },
-    {
-      "id": "14eabeb0afa80e43",
-      "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
-      "url": "https://www.polygon.com/dune-3-alia-anya-taylor-joy-explainer/",
-      "datePublished": "2026-12-18T20:00:18.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Don’t drink the Water of Life while pregnant",
-      "author": "Sam Nelson",
-      "imageUrl": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-taylor-joy-sits-on-a-throne-in-dune-part-3.jpeg",
-      "source": "Polygon"
-    },
-    {
-      "id": "86140bbf681ecdcc",
-      "title": "Where to Stream the MLS Cup Final: Vancouver Whitecaps vs. New England Revolution",
-      "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-mls-final-whitecaps-vs-revolution-1235678600/",
-      "datePublished": "2026-12-18T20:00:00.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Both teams are seeking their first-ever MLS Cup title as Carles Gil and the Revs visit Thomas Muller and the Whitecaps",
-      "author": "Jonathan Zavaleta",
-      "imageUrl": "",
-      "source": "Rolling Stone"
-    },
-    {
-      "id": "07a65ffeee9f71dc",
-      "title": "Read the Screenplay for ‘Your Mother Your Mother Your Mother,’ Which Leads This Year’s Indie Spirit Noms",
-      "url": "https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/",
-      "datePublished": "2026-12-18T20:00:00.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "Exclusive: Read Bassam Tariq's screenplay for \"Your Mother Your Mother Your Mother,\" which was nominated for seven 2027 Independent Spirit Awards.",
-      "author": "Marcus Jones",
-      "imageUrl": "",
-      "source": "IndieWire"
-    },
-    {
-      "id": "cb3eadc70cd4b397",
-      "title": "Eight Years Ago Today, The 'Reject Modernity, Embrace Tradition' Meme Appeared Online",
-      "url": "https://knowyourmeme.com/memes/reject-modernity-embrace-tradition",
-      "datePublished": "2026-12-18T19:59:54.000Z",
-      "category": [
-        "internet-culture"
-      ],
-      "description": "Reject Modernity, Embrace Tradition is a phrase used in image macros to humorously point out the change to an object or place over time, positioning the earlier version as superior.",
-      "author": "",
-      "imageUrl": "https://i.kym-cdn.com/entries/icons/mobile/000/030/284/Screen_Shot_2019-07-01_at_2.47.37_PM.jpg",
-      "source": "Know Your Meme"
-    },
-    {
-      "id": "b22201536ec43124",
-      "title": "Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders”",
-      "url": "https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global/",
-      "datePublished": "2026-12-18T19:59:09.000Z",
-      "category": [
-        "entertainment"
-      ],
-      "description": "The Puerto Rican icon reflects on decades of professional sacrifice, his struggles with mental health, and finding a renewed sense of purpose in music. Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders” Pedro Camacho",
-      "author": "Pedro Camacho",
-      "imageUrl": "",
-      "source": "Consequence"
     }
   ]
 }
